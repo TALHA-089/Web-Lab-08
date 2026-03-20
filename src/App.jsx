@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Store from './pages/Store';
 import Contact from './pages/Contact';
+import Cart from './pages/Cart';
 import Toast from './components/Toast';
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
                     <Route path="about" element={<About />} />
                     <Route path="store" element={<Store onAddToCart={handleAddToCart} />} />
                     <Route path="contact" element={<Contact />} />
+                    <Route path="cart" element={<Cart cart={cart} />} />
                 </Route>
             </Routes>
         </Router>
